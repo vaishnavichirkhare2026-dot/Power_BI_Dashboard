@@ -1,6 +1,8 @@
 # Power_BI_Dashboard
 Power BI Dashboard for Data analysis and visualization
  Digital Marketing Analytics Dashboard
+ Data Source: https://www.kaggle.com/datasets/manishabhatt22/marketing-campaign-performance-dataset
+ 
 
 1. Project Overview
 This project is a Digital Marketing Analytics Dashboard developed using Microsoft Power BI.
